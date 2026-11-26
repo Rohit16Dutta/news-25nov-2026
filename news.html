@@ -29,14 +29,15 @@
   .fig small { font-family: 'Arial Narrow', Arial, sans-serif; font-size: 10.5px; line-height: 11px; color: var(--soft); display: block; }
 
   .regions { display: flex; height: 14px; margin: 5px 0; color: #fff; font-size: 9px; font-weight: 700; letter-spacing: .06em; }
-  .regions div { display: flex; align-items: center; justify-content: center; white-space: nowrap; overflow: hidden; }
+  .regions div { display: flex; align-items: center; justify-content: center; white-space: nowrap; min-width: max-content; padding: 0 5px; }
+  .mapkey { font-family: 'Arial Narrow', Arial, sans-serif; font-size: 10.5px; line-height: 12px; color: var(--soft); margin-top: 5px; }
 
-  .hero { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; height: 222px; }
-  .grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; height: 172px; margin-top: 6px; }
+  .hero { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; height: 208px; }
+  .grid { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; height: 160px; margin-top: 5px; }
   .card { background: var(--card); border: 1px solid var(--rule); position: relative; overflow: hidden; }
   .card svg { display: block; width: 100%; }
-  .hero .card svg { height: 108px; }
-  .grid .card svg { height: 64px; }
+  .hero .card svg { height: 96px; }
+  .grid .card svg { height: 56px; }
   .meta { display: flex; align-items: center; gap: 5px; padding: 5px 6px 0; font-size: 9.5px; font-weight: 700;
     letter-spacing: .04em; color: var(--c); white-space: nowrap; }
   .num { flex: none; width: 16px; height: 16px; border-radius: 50%; background: var(--c); color: #fff; font-size: 9.5px;
@@ -52,11 +53,11 @@
   .src { position: absolute; left: 6px; right: 6px; bottom: 3px; font-family: 'Arial Narrow', Arial, sans-serif;
     font-size: 9.5px; color: #8a8a8a; text-transform: uppercase; letter-spacing: .03em; white-space: nowrap; overflow: hidden; }
 
-  .bottom { display: grid; grid-template-columns: 250px 1fr; gap: 10px; margin-top: 7px; height: 170px; }
+  .bottom { display: grid; grid-template-columns: 250px 1fr; gap: 10px; margin-top: 6px; height: 210px; }
   .label { font-size: 10.5px; font-weight: 700; letter-spacing: .06em; margin-bottom: 3px; }
   .map svg { display: block; width: 250px; height: 127px; }
   .more ol { list-style: none; columns: 3; column-gap: 8px; }
-  .more li { font-family: 'Arial Narrow', Arial, sans-serif; font-size: 10.8px; line-height: 11.75px; white-space: nowrap;
+  .more li { font-family: 'Arial Narrow', Arial, sans-serif; font-size: 10.8px; line-height: 11.3px; white-space: nowrap;
     overflow: hidden; text-overflow: ellipsis; break-inside: avoid; }
   .more li i { display: inline-block; width: 17px; height: 11px; margin-right: 3px; background: var(--c); color: #fff;
     font-style: normal; font-weight: 700; font-size: 8.5px; text-align: center; line-height: 11px; vertical-align: 0; }
@@ -71,7 +72,7 @@
 </head>
 <body>
 <div class="page">
-  <div class="topbar"><span>THE WORLD IN ONE DAY</span><span>52 STORIES · 8 REGIONS · EVERY ONE REPORTED WEDNESDAY 25 NOVEMBER 2026</span></div>
+  <div class="topbar"><span>THE WORLD IN ONE DAY</span><span>64 STORIES · 8 REGIONS · EVERY ONE REPORTED WEDNESDAY 25 NOVEMBER 2026</span></div>
 
   <div class="mast">
     <h1>Wednesday 25 November 2026</h1>
@@ -89,8 +90,8 @@
   </div>
 
   <div class="regions">
-    <div style="flex:16;background:var(--am)">AMERICAS 16</div>
-    <div style="flex:13;background:var(--eu)">EUROPE 13</div>
+    <div style="flex:24;background:var(--am)">AMERICAS 24</div>
+    <div style="flex:17;background:var(--eu)">EUROPE 17</div>
     <div style="flex:6;background:var(--me)">MIDDLE EAST 6</div>
     <div style="flex:4;background:var(--af)">AFRICA 4</div>
     <div style="flex:5;background:var(--as)">ASIA 5</div>
@@ -131,9 +132,9 @@
       <svg viewBox="0 0 320 108" preserveAspectRatio="xMidYMid slice">
         <rect width="320" height="108" fill="#121826"/>
         <g stroke="#2a3348" stroke-width="1"><path d="M0 27 H320 M0 54 H320 M0 81 H320"/></g>
-        <polyline points="10,24 34,27 58,25 82,36 106,42 130,52 154,58 176,74 196,86" fill="none" stroke="#e5484d" stroke-width="3"/>
-        <circle cx="196" cy="86" r="4" fill="#e5484d"/>
-        <text x="12" y="16" font-size="12" font-weight="700" fill="#fff" font-family="Arial">KOSPI 4,697.51</text>
+        <polyline points="10,34 34,37 58,35 82,44 106,50 130,58 154,63 176,74 196,84" fill="none" stroke="#e5484d" stroke-width="3"/>
+        <circle cx="196" cy="84" r="4" fill="#e5484d"/>
+        <text x="12" y="23" font-size="12" font-weight="700" fill="#fff" font-family="Arial">KOSPI 4,697.51</text>
         <g font-family="Arial" font-size="11" font-weight="700">
           <text x="216" y="20" fill="#c9d1e3">KOSPI</text><text x="316" y="20" fill="#ff6b6b" text-anchor="end">−6.2%</text>
           <text x="216" y="38" fill="#c9d1e3">HYNIX</text><text x="316" y="38" fill="#ff6b6b" text-anchor="end">−11.1%</text>
@@ -356,9 +357,10 @@
           <circle cx="151" cy="21" r="6" fill="#6b3c96"/><text x="151" y="24">13</text>
         </g>
       </svg>
+      <div class="mapkey">Pins match story numbers 1–13; colours show region. Stories 14–64 are listed by region at right. Figures as first reported on 25 Nov; tolls may rise.</div>
     </div>
     <div class="more">
-      <div class="label">ALSO ON WEDNESDAY 25 NOVEMBER — 39 MORE STORIES</div>
+      <div class="label">ALSO ON WEDNESDAY 25 NOVEMBER — 51 MORE STORIES</div>
       <ol>
         <li style="--c:var(--am)"><i>14</i><b>Iowa:</b> Army detonates 5 t of lead azide</li>
         <li style="--c:var(--am)"><i>15</i><b>Bogotá:</b> Leader blames attack for blackouts</li>
@@ -374,31 +376,43 @@
         <li style="--c:var(--am)"><i>25</i><b>Texas:</b> TSMC weighs $22.6bn chip plant</li>
         <li style="--c:var(--am)"><i>26</i><b>San Francisco:</b> Uber, Nuro test Lucid robotaxis</li>
         <li style="--c:var(--am)"><i>27</i><b>Round Rock:</b> Dell AI-server sales up 291%</li>
-        <li style="--c:var(--eu)"><i>28</i><b>Berlin:</b> Merz tells Bundestag Russia escalates</li>
-        <li style="--c:var(--eu)"><i>29</i><b>Tallinn:</b> Moscow warns over Estonia border closure</li>
-        <li style="--c:var(--eu)"><i>30</i><b>London/Paris:</b> Eurostar strike cancels trains</li>
-        <li style="--c:var(--eu)"><i>31</i><b>London:</b> Poundland collapses; 11,000 jobs at risk</li>
-        <li style="--c:var(--eu)"><i>32</i><b>London:</b> Panel on nuclear-test veterans' health</li>
-        <li style="--c:var(--eu)"><i>33</i><b>Cardiff:</b> Reform bid to oust Senedd chair fails</li>
-        <li style="--c:var(--eu)"><i>34</i><b>Football:</b> Leak: FIFA eyes 96-year World Cup rights</li>
-        <li style="--c:var(--eu)"><i>35</i><b>Rome:</b> WFP: war cuts food aid for 7.3M</li>
-        <li style="--c:var(--eu)"><i>36</i><b>TV:</b> Moyin Odeniran, 22, wins Bake Off</li>
-        <li style="--c:var(--me)"><i>37</i><b>Gaza:</b> Israeli strikes kill 4 in al-Shati</li>
-        <li style="--c:var(--me)"><i>38</i><b>Gulf:</b> 600+ oil slicks after tanker attacks</li>
-        <li style="--c:var(--me)"><i>39</i><b>Jerusalem:</b> Israel seeks to jail student untried</li>
-        <li style="--c:var(--me)"><i>40</i><b>Shipping:</b> US probes Iran-linked hacks of 50 ships</li>
-        <li style="--c:var(--af)"><i>41</i><b>Benghazi:</b> Libyan army vows to hit back at Kyiv</li>
-        <li style="--c:var(--af)"><i>42</i><b>Johannesburg:</b> Zimbabwean convicted over Russia bid</li>
-        <li style="--c:var(--as)"><i>43</i><b>Jakarta:</b> Ex-police chief named treason suspect</li>
-        <li style="--c:var(--as)"><i>44</i><b>Beijing:</b> Official sentenced to death for spying</li>
-        <li style="--c:var(--as)"><i>45</i><b>Seoul:</b> Rail union to start work-to-rule</li>
-        <li style="--c:var(--oc)"><i>46</i><b>Canberra:</b> Solomons pick Australia as security ally</li>
-        <li style="--c:var(--oc)"><i>47</i><b>Canberra:</b> Online-safety fines up to 5% of revenue</li>
-        <li style="--c:var(--oc)"><i>48</i><b>Sydney:</b> Georgina Long wins top science prize</li>
-        <li style="--c:var(--oc)"><i>49</i><b>Gold Coast:</b> Donald hits 85 off 32 balls for England</li>
-        <li style="--c:var(--sc)"><i>50</i><b>Astronomy:</b> Most distant quasar yet found</li>
-        <li style="--c:var(--sc)"><i>51</i><b>Climate:</b> Lightning may rise 76–140% by 2100</li>
-        <li style="--c:var(--gl)"><i>52</i><b>Games:</b> GTA VI takes $3.8bn on day one</li>
+        <li style="--c:var(--am)"><i>28</i><b>Washington:</b> FDA clears first limb-girdle MD drug</li>
+        <li style="--c:var(--am)"><i>29</i><b>Washington:</b> Medicare Part B premium rises to $209.40</li>
+        <li style="--c:var(--am)"><i>30</i><b>Washington:</b> Shein to pay $100m to settle FTC case</li>
+        <li style="--c:var(--am)"><i>31</i><b>Washington:</b> States fight Character.AI chat auction</li>
+        <li style="--c:var(--am)"><i>32</i><b>Atlanta:</b> Judge orders Fulton 2020 ballot copies out</li>
+        <li style="--c:var(--am)"><i>33</i><b>Mississippi:</b> Six missing after plane crashes offshore</li>
+        <li style="--c:var(--am)"><i>34</i><b>San Francisco:</b> Record November high tide, 8.23 ft</li>
+        <li style="--c:var(--am)"><i>35</i><b>Chicago:</b> O'Hare flights halted by equipment fault</li>
+        <li style="--c:var(--eu)"><i>36</i><b>Berlin:</b> Merz tells Bundestag Russia escalates</li>
+        <li style="--c:var(--eu)"><i>37</i><b>Tallinn:</b> Moscow warns over Estonia border closure</li>
+        <li style="--c:var(--eu)"><i>38</i><b>London/Paris:</b> Eurostar strike cancels trains</li>
+        <li style="--c:var(--eu)"><i>39</i><b>London:</b> Poundland collapses; 11,000 jobs at risk</li>
+        <li style="--c:var(--eu)"><i>40</i><b>London:</b> Panel on nuclear-test veterans' health</li>
+        <li style="--c:var(--eu)"><i>41</i><b>Cardiff:</b> Reform bid to oust Senedd chair fails</li>
+        <li style="--c:var(--eu)"><i>42</i><b>Football:</b> Leak: FIFA eyes 96-year World Cup rights</li>
+        <li style="--c:var(--eu)"><i>43</i><b>Rome:</b> WFP: war cuts food aid for 7.3M</li>
+        <li style="--c:var(--eu)"><i>44</i><b>TV:</b> Moyin Odeniran, 22, wins Bake Off</li>
+        <li style="--c:var(--eu)"><i>45</i><b>London:</b> Public consulted on age-of-consent change</li>
+        <li style="--c:var(--eu)"><i>46</i><b>Amsterdam:</b> Adyen co-CEO van der Does steps down</li>
+        <li style="--c:var(--eu)"><i>47</i><b>Rugby:</b> Ireland captain Sheehan banned 2 weeks</li>
+        <li style="--c:var(--eu)"><i>48</i><b>Books:</b> Children's Booker Prize shortlist named</li>
+        <li style="--c:var(--me)"><i>49</i><b>Gaza:</b> Israeli strikes kill 4 in al-Shati</li>
+        <li style="--c:var(--me)"><i>50</i><b>Gulf:</b> 600+ oil slicks after tanker attacks</li>
+        <li style="--c:var(--me)"><i>51</i><b>Jerusalem:</b> Israel seeks to jail student untried</li>
+        <li style="--c:var(--me)"><i>52</i><b>Shipping:</b> US probes Iran-linked hacks of 50 ships</li>
+        <li style="--c:var(--af)"><i>53</i><b>Benghazi:</b> Libyan army vows to hit back at Kyiv</li>
+        <li style="--c:var(--af)"><i>54</i><b>Johannesburg:</b> Zimbabwean convicted over Russia bid</li>
+        <li style="--c:var(--as)"><i>55</i><b>Jakarta:</b> Ex-police chief named treason suspect</li>
+        <li style="--c:var(--as)"><i>56</i><b>Beijing:</b> Official sentenced to death for spying</li>
+        <li style="--c:var(--as)"><i>57</i><b>Seoul:</b> Rail union to start work-to-rule</li>
+        <li style="--c:var(--oc)"><i>58</i><b>Canberra:</b> Solomons pick Australia as security ally</li>
+        <li style="--c:var(--oc)"><i>59</i><b>Canberra:</b> Online-safety fines up to 5% of revenue</li>
+        <li style="--c:var(--oc)"><i>60</i><b>Sydney:</b> Georgina Long wins top science prize</li>
+        <li style="--c:var(--oc)"><i>61</i><b>Gold Coast:</b> Donald hits 85 off 32 balls for England</li>
+        <li style="--c:var(--sc)"><i>62</i><b>Astronomy:</b> Most distant quasar yet found</li>
+        <li style="--c:var(--sc)"><i>63</i><b>Climate:</b> Lightning may rise 76–140% by 2100</li>
+        <li style="--c:var(--gl)"><i>64</i><b>Games:</b> GTA VI takes $3.8bn on day one</li>
       </ol>
     </div>
   </div>
